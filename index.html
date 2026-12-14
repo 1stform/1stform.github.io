@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | First Form</title>
+  <meta name="description" content="Explore website projects by First Form.">
+  <link rel="canonical" href="https://projects.1stform.ca/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fff;
+      --ink: #060606;
+      --muted: #484848;
+      --rule: #c8c8c8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #060606; --ink: #fff; --muted: #c8c8c8; --rule: #484848; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: auto;
+      max-width: 82rem;
+      padding: 0 clamp(1.25rem, 5vw, 4rem) 3rem;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    a:focus-visible { outline: 3px solid #4385eb; outline-offset: 6px; }
+    header, .brand, .open { display: flex; align-items: center; }
+    header { padding: 1.5rem 0; justify-content: space-between; border-bottom: 1px solid var(--rule); }
+    .brand { gap: .55rem; font-size: 1.35rem; font-weight: 650; letter-spacing: -.045em; }
+    .home { font-size: .95rem; }
+    .home:hover { text-decoration: underline; text-underline-offset: .25em; }
+    h1, h2, p { margin: 0; }
+    h1 {
+      font-size: clamp(3.8rem, 8.4vw, 7.75rem);
+      line-height: 1;
+      letter-spacing: -.068em;
+      font-weight: 600;
+      padding: .62em 0 .45em;
+    }
+    .project {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: clamp(2rem, 6vw, 5rem);
+      align-items: center;
+      border-block: 1px solid var(--rule);
+      padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+    }
+    .project img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 90%; }
+    .type { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 600; }
+    h2 { font-size: clamp(2.15rem, 4vw, 3.5rem); font-weight: 550; line-height: 1.1; letter-spacing: -.055em; margin: .4em 0 .18em; }
+    .location { color: var(--muted); font-size: 1.075rem; }
+    .open {
+      width: fit-content;
+      gap: 1.5rem;
+      margin-top: clamp(1.6rem, 3.5vw, 3.25rem);
+      padding: .85rem 1.15rem;
+      color: var(--paper);
+      background: var(--ink);
+      font-weight: 500;
+      border-radius: .25rem;
+    }
+    .project:hover .open { background: var(--muted); }
+    @media (prefers-reduced-motion: no-preference) {
+      .open svg { transition: transform .2s; }
+      .project:hover svg { transform: translateX(.25rem); }
+    }
+    @media (max-width: 44rem) {
+      .project { grid-template-columns: 1fr; gap: 1.5rem; }
+      .brand { font-size: 1.15rem; }
+      header { padding-block: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="brand"><img src="/favicon.svg" width="33" height="33" alt="">First Form</span>
+    <a class="home" href="https://1stform.ca/">1stform.ca <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <h1>Projects</h1>
+    <a class="project" href="/Hartskihill/">
+      <img src="/Hartskihill/media/hart-winter.webp" width="1125" height="1500" alt="">
+      <div>
+        <p class="type">Website redesign</p>
+        <h2>Hart Ski Hill</h2>
+        <p class="location">Prince George, BC</p>
+        <span class="open">View project
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 10h15m-6-6 6 6-6 6"/>
+          </svg>
+        </span>
+      </div>
+    </a>
+  </main>
+</body>
+</html>
